@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.git/
+*.log
+.env
+*.lock
+package-lock.json
+yarn.lock
+__pycache__/
+*.pyc
+.venv/
+venv/
+.next/
+.cache/
+coverage/
