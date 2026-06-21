@@ -138,9 +138,3 @@ claude-code-allinone/
 - ⭐ [Superpowers](https://github.com/obra/superpowers)
 - ⭐ [Planning with Files](https://github.com/OthmanAdi/planning-with-files)
 
----
-
-## 📝 许可
-
-MIT — 随便用、随便改、随便发。
-
