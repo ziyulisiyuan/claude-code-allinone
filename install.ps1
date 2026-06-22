@@ -1,6 +1,6 @@
 # Claude Code 全家桶 · 一键安装
 # GitHub: https://github.com/ziyulisiyuan/claude-code-allinone
-# 5 个顶级开源项目 + 底层调参，一条命令搞定
+# 6 个顶级开源项目 + 底层调参，一条命令搞定
 
 Write-Host "`n  Claude Code 2026 终极全家桶" -ForegroundColor Cyan
 Write-Host "========================================" -ForegroundColor Cyan
@@ -91,6 +91,23 @@ if ($hasBash) {
     Write-Host "   装完 Git Bash 后运行：bash <(curl -s https://raw.githubusercontent.com/abhisekjha/pith/main/install.sh)" -ForegroundColor Gray
 }
 
+# Anthropic official skills
+Write-Host "`n[7/7] Anthropic 官方技能..." -ForegroundColor Yellow
+try {
+    claude plugin marketplace add anthropics/skills 2>$null
+    $askills = "$env:USERPROFILE\.claude\skills"
+    $amarket = "$env:USERPROFILE\.claude\plugins\marketplaces\anthropic-agent-skills\skills"
+    New-Item -ItemType Directory -Force -Path $askills | Out-Null
+    @("skill-creator","webapp-testing","frontend-design") | ForEach-Object {
+        New-Item -ItemType Directory -Force -Path "$askills\$_" | Out-Null
+        Copy-Item "$amarket\$_\SKILL.md" "$askills\$_\SKILL.md" -Force -ErrorAction SilentlyContinue
+        Write-Host "  ✓ $_" -ForegroundColor Gray
+    }
+    Write-Host "[✓] 3 个官方技能安装完成（152K+ GitHub Stars）" -ForegroundColor Green
+} catch {
+    Write-Host "[!] 官方技能安装失败，可稍后手动装" -ForegroundColor Yellow
+}
+
 # done
 Write-Host "`n========================================" -ForegroundColor Cyan
 Write-Host "  全家桶安装完成！" -ForegroundColor Green
@@ -103,5 +120,6 @@ Write-Host "  ✓ Caveman 精简输出 → 省 65% 输出费" -ForegroundColor G
 Write-Host "  ✓ Pith 压缩输入 → 省 88-92% 读取费" -ForegroundColor Gray
 Write-Host "  ✓ Superpowers → TDD + 系统调试 + 代码审查" -ForegroundColor Gray
 Write-Host "  ✓ Planning with Files → 计划存盘，不怕崩溃" -ForegroundColor Gray
+Write-Host "  ✓ Anthropic 官方技能 → skill-creator + webapp-testing + frontend-design" -ForegroundColor Gray
 Write-Host ""
 pause
