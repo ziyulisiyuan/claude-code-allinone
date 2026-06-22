@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/平台-Windows%20%7C%20macOS%20%7C%20Linux-blue" alt="platform">
   <img src="https://img.shields.io/badge/Claude%20Code-2026-brightgreen" alt="claude code 2026">
-  <img src="https://img.shields.io/badge/插件数-5个顶级开源项目-orange" alt="5 plugins">
+  <img src="https://img.shields.io/badge/插件数-6个顶级开源项目-orange" alt="6 plugins">
   <img src="https://img.shields.io/badge/Token节省-60--85%25-red" alt="save 85%">
   <img src="https://img.shields.io/badge/协议-MIT-yellow" alt="MIT">
 </p>
@@ -18,7 +18,7 @@
 
 用 Claude Code 写代码，Token 烧得飞快？装插件要看英文文档、改 JSON、排查冲突？
 
-**这个仓库 = 一条命令，5 个顶级开源项目 + 底层调参全部配好。**
+**这个仓库 = 一条命令，6 个顶级开源项目 + 底层调参全部配好。**
 
 不用学、不用选、不用担心冲突。双击运行，完事。
 
@@ -33,6 +33,7 @@
 | **Pith** | 社区验证 | 自动压缩文件读取和命令输出 | **88-92% 输入** |
 | **Superpowers** | 235,000+ | 14 个开发技能：TDD、系统调试、代码审查、并行开发 | **质量翻倍** |
 | **Planning with Files** | 23,700+ | 任务计划存磁盘，对话清空/崩溃不丢进度 | **不怕断片** |
+| **Anthropic 官方技能** | 152,000+ | skill-creator + webapp-testing + frontend-design | **零冲突互补** |
 
 ---
 
@@ -78,7 +79,7 @@ bash install.sh
 ## ❓ 常见问题
 
 ### 会冲突吗？
-不会。5 个组件各管各的：底层调参管设置、Caveman 管输出、Pith 管输入、Superpowers 管方法论、Planning 管持久化。互不碰面。
+不会。6 个组件各管各的：底层调参管设置、Caveman 管输出、Pith 管输入、Superpowers 管方法论、Planning 管持久化、Anthropic 官方技能管文档/测试/设计。互不碰面。
 
 ### 能卸载吗？
 能。每个都可独立卸载：
@@ -90,13 +91,13 @@ claude plugin uninstall planning-with-files@planning-with-files
 Pith：`/pith uninstall`
 
 ### 要钱吗？
-全家桶本身 MIT 协议，永久免费。里面引用的 5 个项目也都是 MIT/Apache 开源协议。
+全家桶本身 MIT 协议，永久免费。里面引用的 6 个项目也都是 MIT/Apache 开源协议。
 
 ### 我是小白，能用吗？
 这就是给小白设计的。不需要理解 JSON、Token、插件这些词。双击 → 回车 → 完成。
 
 ### 为什么叫"全家桶"？
-因为把最常用的 5 个东西打包好了——就像你去肯德基点全家桶，不用一样一样单点。
+因为把最常用的 6 个东西打包好了——就像你去肯德基点全家桶，不用一样一样单点。
 
 ---
 
@@ -124,6 +125,7 @@ claude-code-allinone/
 | Pith | [abhisekjha](https://github.com/abhisekjha/pith) | MIT |
 | Superpowers | [obra](https://github.com/obra/superpowers) | MIT |
 | Planning with Files | [OthmanAdi](https://github.com/OthmanAdi/planning-with-files) | MIT |
+| Anthropic 官方技能 | [anthropics](https://github.com/anthropics/skills) | MIT |
 
 使用本脚本即表示你同意各项目的原始许可条款。
 
@@ -131,10 +133,11 @@ claude-code-allinone/
 
 ## 🙏 致谢
 
-感谢以上 4 个开源项目的作者。没有他们，这个全家桶就不存在。如果你觉得有用，请给这些项目点个 Star：
+感谢以上 5 个开源项目的作者。没有他们，这个全家桶就不存在。如果你觉得有用，请给这些项目点个 Star：
 
 - ⭐ [Caveman](https://github.com/JuliusBrussee/caveman)
 - ⭐ [Pith](https://github.com/abhisekjha/pith)
 - ⭐ [Superpowers](https://github.com/obra/superpowers)
 - ⭐ [Planning with Files](https://github.com/OthmanAdi/planning-with-files)
+- ⭐ [Anthropic 官方技能](https://github.com/anthropics/skills)
 
