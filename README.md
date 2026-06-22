@@ -131,7 +131,7 @@ claude-code-allinone/
 
 ## 🙏 致谢
 
-感谢以上 4 个开源项目的作者。没有他们，这个全家桶就不存在。如果你觉得有用，请给这些项目点 Star：
+感谢以上 4 个开源项目的作者。没有他们，这个全家桶就不存在。如果你觉得有用，请给这些项目点个 Star：
 
 - ⭐ [Caveman](https://github.com/JuliusBrussee/caveman)
 - ⭐ [Pith](https://github.com/abhisekjha/pith)
